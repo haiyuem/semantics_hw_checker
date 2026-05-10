@@ -1,0 +1,9 @@
+# Model and SAE checkpoints — re-download via Setup in README
+Qwen/
+SAE-Res-Qwen3-1.7B-Base-W32K-L0_50/
+
+# Internal markdown notes at repo root (CLAUDE.md, project_notes.md,
+# project_plan_summary.md, worklog.md). README.md is the only public doc.
+/*.md
+run.sh
+!README.md
